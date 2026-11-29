@@ -30,10 +30,10 @@ android {
 
     defaultConfig {
         applicationId = "app.dynamicdragon.ai_system_architecture"
-        minSdk = 23
+        minSdk = flutter.minSdkVersion
         targetSdk = 36
-        versionCode = 3
-        versionName = "3.0.1"
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
     }
 
     signingConfigs {
@@ -48,8 +48,12 @@ android {
     buildTypes {
         release {
             signingConfig = signingConfigs.getByName("release")
-            isMinifyEnabled = false
-            isShrinkResources = false
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
         }
     }
 }

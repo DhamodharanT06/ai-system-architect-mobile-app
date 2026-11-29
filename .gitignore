@@ -43,3 +43,20 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+/android/build/
+
+# Android release artifacts
+*.aab
+*.apk
+
+# Android R8 / ProGuard mapping files
+**/outputs/mapping/
+**/outputs/mapping.txt
+
+# Flutter Dart obfuscation debug symbols
+/build/symbols/
+
+# Signing credentials
+android/key.properties
+android/app/upload-keystore.jks
