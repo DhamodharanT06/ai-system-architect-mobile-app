@@ -117,14 +117,14 @@ class SettingsScreen extends StatelessWidget {
                               fontWeight: FontWeight.w600,
                             ),
                           ),
-                          Text(
-                            'Version 2.0.0',
-                            style: TextStyle(
-                              color: AppColors.textMuted,
-                              fontSize: 12,
-                              fontWeight: FontWeight.w600,
-                            ),
-                          ),
+                          // Text(
+                          //   'Version 2.0.0',
+                          //   style: TextStyle(
+                          //     color: AppColors.textMuted,
+                          //     fontSize: 12,
+                          //     fontWeight: FontWeight.w600,
+                          //   ),
+                          // ),
                         ],
                       ),
                     ],
